@@ -13,7 +13,7 @@
 ```
 ##Parameters
 ###General Options
-_name_ - Name of the target.
+_name_ - Name of the target. [String](String)
 ###Connection Options
 _host_ - Host the Elasticsearch node is running on. [String](String) Default: localhost  
 _port_ - Port the Elasticsearch node is running on. [Integer](Integer) Default: 9200  
