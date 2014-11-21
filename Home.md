@@ -15,9 +15,9 @@
 ###General Options
 _name_ - Name of the target.
 ###Connection Options
-_host_ - Host the Elasticsearch node is running on. [String] Default: localhost
-_port_ - Port the Elasticsearch node is running on. [Integer] Default: 9200
+_host_ - Host the Elasticsearch node is running on. [String] Default: localhost  
+_port_ - Port the Elasticsearch node is running on. [Integer] Default: 9200  
 ###Data Options
-_index_ - Index to write to, if it doesn't exist it will be created. [Layout] Default: logstash-${shortdate}
-_documentType_ - Type of document. [Layout] Default: logevent
-_fields_ - A collection of fields. Each field contains a mapping between a NLog layout and a named field.
+_index_ - Index to write to, if it doesn't exist it will be created. [Layout] Default: logstash-${shortdate}  
+_documentType_ - Type of document. [Layout] Default: logevent  
+_fields_ - A collection of fields. Each field contains a mapping between a NLog layout and a named field.  
