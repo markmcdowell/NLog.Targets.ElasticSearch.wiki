@@ -19,3 +19,4 @@
     * _name_ - Name of the field. [String](String)  
     * _layout_ - Layout that should be used to calculate the value for the field. [Layout](Layout)
     * _layoutType_ - .Net type to convert the field into. [Type](Type) Default: System.String
+* _throwExceptions_ (since version 1.0.19) - Allows target to rethrow exception when writing to elasticsearch. May be usefull when ElasticSearch target is used within [FallbackGroup](https://github.com/NLog/NLog/wiki/FallbackGroup-target) target. [Boolean](Boolean) Default: false
