@@ -24,7 +24,7 @@ documentType | [Layout](Layout) | Type of document. | lodgement | |
 | includeAllProperties | [Boolean](Boolean) | Optionally include all properties from the log event | False | |
 | excludedProperties | [String](String) | Works with _includeAllProperties_ to exclude specific properties. |  | | 
 | connectionStringName | [String](String) | Optionally retrieve the Uri from a connection string. | | 1.0.0 |
-| throwExceptions | [Boolean](Boolean) | Allows target to rethrow exception when writing to elasticsearch. May be usefull when ElasticSearch target is used within [FallbackGroup](https://github.com/NLog/NLog/wiki/FallbackGroup-target) target. |  false | 1.0.19
+| throwExceptions | [Boolean](Boolean) | Allows target to rethrow exception when writing to elasticsearch. May be usefull when ElasticSearch target is used within [FallbackGroup](https://github.com/NLog/NLog/wiki/FallbackGroup-target) target. |  false | 1.0.19 |
 
 * _fields_ - A collection of fields. Each field contains a mapping between a NLog layout and a named field.
     * _name_ - Name of the field. [String](String)  
