@@ -9,7 +9,8 @@
           throwExceptions="Boolean"
           includeAllProperties="Boolean"
           excludedProperties="String"
-          connectionStringName="String">
+          connectionStringName="String"
+          disableAutomaticProxyDetection="Boolean">
     <field name="String" layout="Layout" layoutType="Type" /><!-- repeated, optional -->
   </target>
 </targets>
@@ -27,3 +28,4 @@
 * _excludedProperties_ - Works with _includeAllProperties_ to exclude specific properties. [String](String)
 * _connectionStringName_ - Optionally retrieve the Uri from a connection string. [String](String)
 * _throwExceptions_ (since version 1.0.19) - Allows target to rethrow exception when writing to elasticsearch. May be usefull when ElasticSearch target is used within [FallbackGroup](https://github.com/NLog/NLog/wiki/FallbackGroup-target) target. [Boolean](Boolean) Default: false
+* _ disableAutomaticProxyDetection_ (since version 2.0.5) - Optionally disable automatic proxy detection. [Boolean](Boolean)
