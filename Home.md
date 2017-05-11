@@ -1,4 +1,4 @@
-##Configuration Syntax
+## Configuration Syntax
 ```xml
 <targets>
   <target xsi:type="ElasticSearch" 
@@ -16,7 +16,7 @@
   </target>
 </targets>
 ```
-##Parameters
+## Parameters
 * _name_ - Name of the target. [String](String) 
 * _uri_ - Uri of a Elasticsearch node. Multiple can be passed comma seperated. [String](String) Default: http://localhost:9200  
 * _index_ - Index to write to, if it doesn't exist it will be created. [Layout](Layout) Default: logstash-${date:format=yyyy.MM.dd}  
