@@ -6,7 +6,6 @@
           uri="String"
           index="Layout"
           documentType="Layout"
-          throwExceptions="Boolean"
           includeAllProperties="Boolean"
           excludedProperties="String"
           connectionStringName="String"
@@ -28,6 +27,5 @@
 * _includeAllProperties_ - Optionally include all properties from the log event. [Boolean](Boolean) Default: False
 * _excludedProperties_ - Works with _includeAllProperties_ to exclude specific properties. [String](String)
 * _connectionStringName_ - Optionally retrieve the Uri from a connection string. [String](String)
-* _throwExceptions_ (since version 1.0.19) - Allows target to rethrow exception when writing to elasticsearch. May be usefull when ElasticSearch target is used within [FallbackGroup](https://github.com/NLog/NLog/wiki/FallbackGroup-target) target. [Boolean](Boolean) Default: false
 * _disableAutomaticProxyDetection_ (since version 2.0.5) - Optionally disable automatic proxy detection. [Boolean](Boolean)
 * _pipeline_ - Name of the [pipeline](https://www.elastic.co/guide/en/elasticsearch/reference/master/ingest.html) defined on ingestion node. [String](String) 
