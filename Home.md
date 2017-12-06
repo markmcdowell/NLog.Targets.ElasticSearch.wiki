@@ -10,7 +10,10 @@
           excludedProperties="String"
           connectionStringName="String"
           disableAutomaticProxyDetection="Boolean"
-          pipeline="String">
+          pipeline="String"
+          requireAuth="Boolean"
+          username="String"
+          password="String">
     <field name="String" layout="Layout" layoutType="Type" /><!-- repeated, optional -->
   </target>
 </targets>
@@ -29,3 +32,6 @@
 * _connectionStringName_ - Optionally retrieve the Uri from a connection string. [String](String)
 * _disableAutomaticProxyDetection_ (since version 2.0.5) - Optionally disable automatic proxy detection. [Boolean](Boolean)
 * _pipeline_ - Name of the [pipeline](https://www.elastic.co/guide/en/elasticsearch/reference/master/ingest.html) defined on ingestion node. [String](String) 
+* _requireAuth_ - Optionally enable basic authentication. [Boolean](Boolean) Default: False
+* _username_ - Username for basic authentication. [String](String)
+* _password_ - Password for basic authentication. [String](String)
