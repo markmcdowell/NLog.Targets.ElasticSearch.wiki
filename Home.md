@@ -19,7 +19,7 @@
 ```
 ## Parameters
 * _name_ - Name of the target. [String](String) 
-* _uri_ - Uri of a Elasticsearch node. Multiple can be passed comma seperated. [String](String) Default: http://localhost:9200  
+* _uri_ - Uri of a Elasticsearch node. Multiple can be passed comma separated. [String](String) Default: http://localhost:9200  
 * _index_ - Index to write to, if it doesn't exist it will be created. [Layout](Layout) Default: logstash-${date:format=yyyy.MM.dd}  
 * _documentType_ - Type of document. [Layout](Layout) Default: logevent  
 * _fields_ - A collection of fields. Each field contains a mapping between a NLog layout and a named field.
