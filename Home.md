@@ -33,3 +33,13 @@
 * _requireAuth_ - Optionally enable basic authentication. [Boolean](Boolean) Default: False
 * _username_ - Username for basic authentication. [String](String)
 * _password_ - Password for basic authentication. [String](String)
+
+###  Including MDLC as Field (NET Core - BeginScope)
+
+```xml
+<target xsi:type="ElasticSearch">
+    <field name="mdlc" layoutType="System.Object">
+        <layout xsi:type="JsonLayout" includeMdlc="true" />
+    </field>
+</target>
+```
