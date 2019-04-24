@@ -33,6 +33,7 @@
 * _requireAuth_ - Optionally enable basic authentication. [Boolean](Boolean) Default: False
 * _username_ - Username for basic authentication. [String](String)
 * _password_ - Password for basic authentication. [String](String)
+* _DisablePing_ - Set it to true to disable use of ping to checking if node is alive.  [Boolean]
 
 ###  Including MDLC as Field (NET Core - BeginScope)
 
