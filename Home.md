@@ -8,7 +8,6 @@
           documentType="Layout"
           includeAllProperties="Boolean"
           excludedProperties="String"
-          connectionStringName="String"
           disableAutomaticProxyDetection="Boolean"
           requireAuth="Boolean"
           username="String"
@@ -28,7 +27,6 @@
     * _layoutType_ - .Net type to convert the field into. [Type](Type) Default: System.String
 * _includeAllProperties_ - Optionally include all properties from the log event. [Boolean](Boolean) Default: False
 * _excludedProperties_ - Works with _includeAllProperties_ to exclude specific properties. [String](String)
-* _connectionStringName_ - Optionally retrieve the Uri from a connection string. [String](String)
 * _disableAutomaticProxyDetection_ (since version 2.0.5) - Optionally disable automatic proxy detection. [Boolean](Boolean)
 * _requireAuth_ - Optionally enable basic authentication. [Boolean](Boolean) Default: False
 * _username_ - Username for basic authentication. [String](String)
