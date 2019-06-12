@@ -42,3 +42,29 @@
     </field>
 </target>
 ```
+
+### Using ConnectionString for ElasticSearch Uri
+
+#### Example of appsettings.json
+```json
+{
+  "ConnectionStrings": {
+    "ElasticUrl": "http://localhost:9200"
+  }
+}
+```
+Can be extracted using [${configsetting}](https://github.com/NLog/NLog/wiki/ConfigSetting-Layout-Renderer) from [NLog.Extensions.Logging](https://www.nuget.org/packages/NLog.Extensions.Logging) nuget package:
+
+* `${configsetting:item=ConnectionStrings.ElasticUrl}`
+
+#### Example of app.config:
+```xml
+<configuration>
+  <connectionStrings>
+    <add name="ElasticUrl" connectionString="http://localhost:9200"/>
+  </connectionStrings>
+</configuration>
+```
+Can be extracted using [${appsetting}](https://github.com/NLog/NLog/wiki/AppSetting-Layout-Renderer) from when using NLog 4.6.5:
+
+* `${appsetting:item=ConnectionStrings.ElasticUrl}`
