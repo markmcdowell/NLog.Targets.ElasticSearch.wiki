@@ -30,10 +30,17 @@
 * _includeAllProperties_ - Optionally include all properties from the log event. [Boolean](Boolean) Default: False
 * _excludedProperties_ - Works with _includeAllProperties_ to exclude specific properties. [String](String)
 * _disableAutomaticProxyDetection_ (since version 2.0.5) - Optionally disable automatic proxy detection. [Boolean](Boolean)
+* _disablePing_ (since version 5.1.0) - Set it to true to disable use of ping to checking if node is alive.  [Boolean]
+* _EnableHttpCompression_ (since version 5.1.0) - Set it to true to enable HttpCompression (Must be enabled on server). [Boolean]
+* _DisableCertificateValidation_ (since version 7.2.0) - Set it to true to disable SSL certificate validation. [Boolean]
+* _pipeline_ (since version 5.1.0) -Optionally configure pipeline. [Layout](Layout)
+* _proxyAddress_ (since version 7.2.0) - Optionally configure proxy address. [Layout](Layout)
+* _proxyUserName_ (since version 7.2.0) - Optionally configure proxy login username. [Layout](Layout)
+* _proxyPassword_ (since version 7.2.0) - Optionally configure proxy login password. [Layout](Layout)
 * _requireAuth_ - Optionally enable basic authentication. [Boolean](Boolean) Default: False
 * _username_ - Username for basic authentication. Must be provided when using elastic cloud. [Layout](Layout)
 * _password_ - Password for basic authentication. Must be provided when using elastic cloud. [Layout](Layout)
-* _DisablePing_ - Set it to true to disable use of ping to checking if node is alive.  [Boolean]
+
 
 ###  Including MDLC as Field (NET Core - BeginScope)
 
