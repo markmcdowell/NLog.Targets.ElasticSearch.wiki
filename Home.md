@@ -32,7 +32,8 @@
 * _maxRecursionLimit_ - Limits how far the reflection will go down the object graph. Introduce with 7.2.0. Default: -1
     * -1 = No limits without reference loop checking (Default - Can give stackoverflow/deadlock for complex objects)
     * 0 = No reflection only perform object ToString
-    * 1 = Simple reflection where only direct properties are included.  
+    * 1 = Simple reflection where only direct properties are included.
+    * 2 = Full reflection but with checking of reference loops
 * _disableAutomaticProxyDetection_ (since version 2.0.5) - Optionally disable automatic proxy detection. [Boolean](Boolean)
 * _disablePing_ (since version 5.1.0) - Set it to true to disable use of ping to checking if node is alive.  [Boolean]
 * _EnableHttpCompression_ (since version 5.1.0) - Set it to true to enable HttpCompression (Must be enabled on server). [Boolean]
