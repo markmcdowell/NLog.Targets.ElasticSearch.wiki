@@ -22,7 +22,8 @@
 * _uri_ - Uri of a Elasticsearch node. Multiple can be passed comma separated. Ignored if cloud id is provided. [Layout](Layout) Default: http://localhost:9200  
 * _cloudId_ - Id of an elastic cloud hosted deployment. [Layout](Layout) Default: `empty` 
 * _index_ - Index to write to, if it doesn't exist it will be created. [Layout](Layout) Default: logstash-${date:format=yyyy.MM.dd}  
-* _documentType_ - Type of document. [Layout](Layout) Default: logevent  
+* _documentType_ - Type of document. [Layout](Layout) Default: _doc
+  > Version 7.2 (and older) used the default `logevent` but it has now been [deprecated](https://www.elastic.co/guide/en/elasticsearch/reference/current/removal-of-types.html).
 * _fields_ - A collection of fields. Each field contains a mapping between a NLog layout and a named field.
     * _name_ - Name of the field. [String](String)  
     * _layout_ - Layout that should be used to calculate the value for the field. [Layout](Layout)
@@ -35,9 +36,9 @@
     * 1 = Simple reflection where only direct properties are included.
     * 2 = Full reflection but with checking of reference loops
 * _disableAutomaticProxyDetection_ (since version 2.0.5) - Optionally disable automatic proxy detection. [Boolean](Boolean)
-* _disablePing_ (since version 5.1.0) - Set it to true to disable use of ping to checking if node is alive.  [Boolean]
-* _EnableHttpCompression_ (since version 5.1.0) - Set it to true to enable HttpCompression (Must be enabled on server). [Boolean]
-* _DisableCertificateValidation_ (since version 7.2.0) - Set it to true to disable SSL certificate validation. [Boolean]
+* _disablePing_ (since version 5.1.0) - Set it to true to disable use of ping to checking if node is alive. [Boolean](Boolean)
+* _enableHttpCompression_ (since version 5.1.0) - Set it to true to enable HttpCompression (Must be enabled on server). [Boolean](Boolean)
+* _disableCertificateValidation_ (since version 7.2.0) - Set it to true to disable SSL certificate validation. [Boolean](Boolean)
 * _pipeline_ (since version 5.1.0) -Optionally configure pipeline. [Layout](Layout)
 * _proxyAddress_ (since version 7.2.0) - Optionally configure proxy address. [Layout](Layout)
 * _proxyUserName_ (since version 7.2.0) - Optionally configure proxy login username. [Layout](Layout)
