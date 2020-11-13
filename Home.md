@@ -84,3 +84,12 @@ Can be extracted using [${configsetting}](https://github.com/NLog/NLog/wiki/Conf
 Can be extracted using [${appsetting}](https://github.com/NLog/NLog/wiki/AppSetting-Layout-Renderer) from when using NLog 4.6.5:
 
 * `${appsetting:item=ConnectionStrings.ElasticUrl}`
+
+### Disable reflection of certain object types:
+
+Skips reflecttion for System.Uri-types and instead just do object.ToString():
+```xml
+<target xsi:type="ElasticSearch">
+   <typeconverter objecttype="System.Uri, System.Private.Uri" />
+</target>
+```
