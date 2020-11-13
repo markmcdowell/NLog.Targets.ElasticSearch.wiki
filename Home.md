@@ -24,7 +24,7 @@
 * _index_ - Index to write to, if it doesn't exist it will be created. [Layout](Layout) Default: logstash-${date:format=yyyy.MM.dd}  
 * _documentType_ - Type of document. [Layout](Layout) Default: _doc
   > Version 7.2 (and older) used the default `logevent` but it has now been [deprecated](https://www.elastic.co/guide/en/elasticsearch/reference/current/removal-of-types.html).
-* _opCodeCreate_ (since version 7.5.0) - Change OpCode from the default `index` to `create` for support of data-streams in Elastic 7.9 [Boolean](Boolean)
+* _opCodeCreate_ (since version 7.5.0) - Change OpCode from the default `index` to `create` for support of data-streams in Elastic 7.9 [Boolean](Boolean). Default: False
 * _fields_ - A collection of fields. Each field contains a mapping between a NLog layout and a named field.
     * _name_ - Name of the field. [String](String)  
     * _layout_ - Layout that should be used to calculate the value for the field. [Layout](Layout)
@@ -36,7 +36,7 @@
     * 0 = No reflection only perform object ToString
     * 1 = Simple reflection where only direct properties are included.
     * 2 = Full reflection but with checking of reference loops
-* _enableJsonLayout_ (since version 7.3.0) - Provided own [JsonLayout](https://github.com/NLog/NLog/wiki/JsonLayout) (Ex. [EcsLayout](https://www.nuget.org/packages/Elastic.CommonSchema.NLog/)), instead of relying on ElasticSearch.Net JsonSerialization. [Boolean](Boolean)
+* _enableJsonLayout_ (since version 7.3.0) - Provided own [JsonLayout](https://github.com/NLog/NLog/wiki/JsonLayout) (Ex. [EcsLayout](https://www.nuget.org/packages/Elastic.CommonSchema.NLog/)), instead of relying on ElasticSearch.Net JsonSerialization. [Boolean](Boolean). Default: False
 * _disableAutomaticProxyDetection_ (since version 2.0.5) - Optionally disable automatic proxy detection. [Boolean](Boolean)
 * _disablePing_ (since version 5.1.0) - Set it to true to disable use of ping to checking if node is alive. [Boolean](Boolean)
 * _enableHttpCompression_ (since version 5.1.0) - Set it to true to enable HttpCompression (Must be enabled on server). [Boolean](Boolean)
