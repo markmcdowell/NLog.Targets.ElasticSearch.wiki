@@ -24,6 +24,8 @@
 * _index_ - Index to write to, if it doesn't exist it will be created. [Layout](Layout) Default: logstash-${date:format=yyyy.MM.dd}  
 * _documentType_ - Type of document. [Layout](Layout) Default: _doc
   > Version 7.2 (and older) used the default `logevent` but it has now been [deprecated](https://www.elastic.co/guide/en/elasticsearch/reference/current/removal-of-types.html).
+
+  > When connecting to Elastic-Server 8.0 make sure to use `documentType=""` to avoid unknown parameter error.
 * _opCodeCreate_ (since version 7.5.0) - Change OpCode from the default `index` to `create` for support of data-streams in Elastic 7.9 [Boolean](Boolean). Default: False
 * _fields_ - A collection of fields. Each field contains a mapping between a NLog layout and a named field.
     * _name_ - Name of the field. [String](String)  
