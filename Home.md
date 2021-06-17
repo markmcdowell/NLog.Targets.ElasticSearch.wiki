@@ -5,15 +5,18 @@
           name="String"
           uri="Layout"
           cloudId="Layout"
+          apiKeyId="String" <!-- optional -->
+          apiKey="String"   <!-- optional, if cloudId, apiKey and apiKeyId is provided, ApiKeyAuthenticationCredentials will be used, otherwise, BasicAuthenticationCredentials is used -->
           index="Layout"
           documentType="Layout"
           includeAllProperties="Boolean"
+          includeDefaultFields="Boolean"  <!-- optional -->
           excludedProperties="String"
           disableAutomaticProxyDetection="Boolean"
           requireAuth="Boolean"
           username="Layout"
           password="Layout">
-    <field name="String" layout="Layout" layoutType="Type" /><!-- repeated, optional -->
+    <field name="String" layout="Layout" layoutType="Type" /><!-- repeated, optional, if includeDefaultFields=true, you need to explicitly specify fields, otherwise, will use the properties found in the exception object  -->
   </target>
 </targets>
 ```
