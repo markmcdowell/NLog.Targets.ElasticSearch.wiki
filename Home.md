@@ -54,7 +54,7 @@
 * _requireAuth_ - Optionally enable basic authentication. [Boolean](Boolean) Default: False
 * _username_ - Username for basic authentication. Can also be used together with _cloudId_. [Layout](Layout)
 * _password_ - Password for basic authentication. Can also be used together with _cloudId_. [Layout](Layout)
-* _cloudId_ - Id for Elastic Cloud hosted deployment. [Layout](Layout) Default: `empty` 
+* _cloudId_ -  (since version 7.1.1) Id for Elastic Cloud hosted deployment. [Layout](Layout) Default: `empty` 
 * _apiKeyId_ - (since version 7.6.) - API key authentication for Elastic Cloud using `ApiKeyAuthenticationCredentials`. [Layout](Layout)
 * _apiKey_ - (since version 7.6.) - API key authentication for Elastic Cloud using `ApiKeyAuthenticationCredentials`. [Layout](Layout)
 
