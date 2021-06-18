@@ -52,9 +52,9 @@
 * _proxyUserName_ (since version 7.2.0) - Optionally configure proxy login username. [Layout](Layout)
 * _proxyPassword_ (since version 7.2.0) - Optionally configure proxy login password. [Layout](Layout)
 * _requireAuth_ - Optionally enable basic authentication. [Boolean](Boolean) Default: False
+* _username_ - Username for basic authentication. Can also be used together with _cloudId_. [Layout](Layout)
+* _password_ - Password for basic authentication. Can also be used together with _cloudId_. [Layout](Layout)
 * _cloudId_ - Id for Elastic Cloud hosted deployment. [Layout](Layout) Default: `empty` 
-* _username_ - Username for basic authentication for Elastic Cloud using `BasicAuthenticationCredentials`. [Layout](Layout)
-* _password_ - Password for basic authentication for Elastic Cloud using `BasicAuthenticationCredentials`. [Layout](Layout)
 * _apiKeyId_ - (since version 7.6.) - API key authentication for Elastic Cloud using `ApiKeyAuthenticationCredentials`. [Layout](Layout)
 * _apiKey_ - (since version 7.6.) - API key authentication for Elastic Cloud using `ApiKeyAuthenticationCredentials`. [Layout](Layout)
 
