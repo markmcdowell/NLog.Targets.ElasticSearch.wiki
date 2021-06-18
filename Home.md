@@ -4,9 +4,6 @@
   <target xsi:type="ElasticSearch" 
           name="String"
           uri="Layout"
-          cloudId="Layout"
-          apiKeyId="Layout"
-          apiKey="Layout"
           index="Layout"
           documentType="Layout"
           includeDefaultFields="Boolean"
@@ -15,7 +12,10 @@
           disableAutomaticProxyDetection="Boolean"
           requireAuth="Boolean"
           username="Layout"
-          password="Layout">
+          password="Layout"
+          cloudId="Layout"
+          apiKeyId="Layout"
+          apiKey="Layout">
     <field name="String" layout="Layout" layoutType="Type" /><!-- repeated, optional, if includeDefaultFields=true, you need to explicitly specify fields, otherwise, will use the properties found in the exception object  -->
   </target>
 </targets>
