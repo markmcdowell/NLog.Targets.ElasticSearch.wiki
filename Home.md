@@ -5,12 +5,12 @@
           name="String"
           uri="Layout"
           cloudId="Layout"
-          apiKeyId="String" <!-- optional -->
-          apiKey="String"   <!-- optional, if cloudId, apiKey and apiKeyId is provided, ApiKeyAuthenticationCredentials will be used, otherwise, BasicAuthenticationCredentials is used -->
+          apiKeyId="String"
+          apiKey="String"
           index="Layout"
           documentType="Layout"
           includeAllProperties="Boolean"
-          includeDefaultFields="Boolean"  <!-- optional -->
+          includeDefaultFields="Boolean"
           excludedProperties="String"
           disableAutomaticProxyDetection="Boolean"
           requireAuth="Boolean"
@@ -23,7 +23,6 @@
 ## Parameters
 * _name_ - Name of the target. [String](String) 
 * _uri_ - Uri of a Elasticsearch node. Multiple can be passed comma separated. Ignored if cloud id is provided. [Layout](Layout) Default: http://localhost:9200  
-* _cloudId_ - Id of an elastic cloud hosted deployment. [Layout](Layout) Default: `empty` 
 * _index_ - Index to write to, if it doesn't exist it will be created. [Layout](Layout) Default: logstash-${date:format=yyyy.MM.dd}  
 * _documentType_ - Type of document. [Layout](Layout) Default: _doc
   > Version 7.2 (and older) used the default `logevent` but it has now been [deprecated](https://www.elastic.co/guide/en/elasticsearch/reference/current/removal-of-types.html).
@@ -34,7 +33,9 @@
     * _name_ - Name of the field. [String](String)  
     * _layout_ - Layout that should be used to calculate the value for the field. [Layout](Layout)
     * _layoutType_ - .Net type to convert the field into. [Type](Type) Default: System.String
-* _includeAllProperties_ - Optionally include all properties from the log event. [Boolean](Boolean) Default: False
+* _includeDefaultFields_ (since version 7.6.0) - Always include the `<field>` for `@timestamp`, `level`, `message` and `exception`.  [Boolean](Boolean) Default: True
+* _includeAllProperties_ - Include LogEvent Properties captured from structured logging. [Boolean](Boolean) Default: False
+   <!-- optional, if cloudId, apiKey and apiKeyId is provided, ApiKeyAuthenticationCredentials will be used, otherwise, BasicAuthenticationCredentials is used -->
 * _excludedProperties_ - Works with _includeAllProperties_ to exclude specific properties. [String](String)
 * _maxRecursionLimit_ (since version 7.2.0) - Limits how far the reflection will go down the object graph. Default: -1
     * -1 = No limits without reference loop checking (Default - Can give stackoverflow/deadlock for complex objects)
@@ -51,9 +52,11 @@
 * _proxyUserName_ (since version 7.2.0) - Optionally configure proxy login username. [Layout](Layout)
 * _proxyPassword_ (since version 7.2.0) - Optionally configure proxy login password. [Layout](Layout)
 * _requireAuth_ - Optionally enable basic authentication. [Boolean](Boolean) Default: False
-* _username_ - Username for basic authentication. Must be provided when using elastic cloud. [Layout](Layout)
-* _password_ - Password for basic authentication. Must be provided when using elastic cloud. [Layout](Layout)
-
+* _cloudId_ - Id for Elastic Cloud hosted deployment. [Layout](Layout) Default: `empty` 
+* _username_ - Username for basic authentication for Elastic Cloud using `BasicAuthenticationCredentials`. [Layout](Layout)
+* _password_ - Password for basic authentication for Elastic Cloud using `BasicAuthenticationCredentials`. [Layout](Layout)
+* _apiKeyId_ - (since version 7.6.) - API key authentication for Elastic Cloud using `ApiKeyAuthenticationCredentials`. [Layout](Layout)
+* _apiKey_ - (since version 7.6.) - API key authentication for Elastic Cloud using `ApiKeyAuthenticationCredentials`. [Layout](Layout)
 
 ###  Including MDLC as Field (NET Core - BeginScope)
 
